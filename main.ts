@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line = "Sorry I missed the 9 AM call. My calendar reminded me yesterday and I thought I would remember.";
+const line = "Sorry I missed 9 AM — my calendar reminded yesterday-me, and he confidently decided future-me had it covered.";
 const LIMIT = 120;
 
 if (

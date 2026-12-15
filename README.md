@@ -2,11 +2,11 @@
 
 # Missed the 9 AM Call? Best One-Line Excuse Wins
 
-> Sorry I missed the 9 AM call. My calendar reminded me yesterday and I thought I would remember.
+> Sorry I missed 9 AM — my calendar reminded yesterday-me, and he confidently decided future-me had it covered.
 
 ## Why it works
 
-Draft entry; revision in progress.
+It dodges the worn-out alarm-clock and traffic excuses and blames a believable, very modern failure: a calendar reminder that landed a day early. Splitting the speaker into "yesterday-me" and "future-me" makes the excuse feel like a tiny office drama — past self made a confident decision, present self pays for it — and "confidently decided" is the punchline word, since that confidence was clearly misplaced. Revision note: the first draft explained the reminder flatly ("I thought I would remember"); a second pass introduced the yesterday-me/future-me split, and the final pass tightened it under the 120-character limit by cutting "the call" and swapping "was sure" for "confidently decided" so the joke lands on the last clause.
 
 ## Run
 
